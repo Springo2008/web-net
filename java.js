@@ -53,7 +53,7 @@ function disableTxt() {
 /*function undisableTxt() {
   
 <audio src="sfx/jazz-lounge-elevator-music-332339.mp3" loop controls></audio>
-
+ <audio id="audio1" src="sfx/jazz-lounge-elevator-music-322314.mp3" autoplay loop controls></audio>
 
 
 */
